@@ -1,0 +1,173 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "89842D4E",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6740022997",
+    "_developerTeamID" : "FWSNL8UH68",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 769155027.16727197,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21683198",
+      "localizations" : [
+
+      ],
+      "name" : " JV-Scan Membership",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "0.99",
+          "familyShareable" : false,
+          "groupNumber" : 3,
+          "internalID" : "6745701350",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "3 times, every 11th day - Day 1, 12, 23",
+              "displayName" : "Bronze Health Membership",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.jvscan.bronze",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : " Bronze Test 1",
+          "subscriptionGroupID" : "21683198",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "59.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6745680797",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "3 times, every 11th day - Day 1, 12, 23",
+              "displayName" : "Bronze Health Membership",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "bronze_1_month",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Bronze Health Membership",
+          "subscriptionGroupID" : "21683198",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "0.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6745685492",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "3 times, every 11th day - Day 1, 12, 23",
+              "displayName" : "Bronze Health Membership",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "bronze_test_1_moth",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Bronze Test",
+          "subscriptionGroupID" : "21683198",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

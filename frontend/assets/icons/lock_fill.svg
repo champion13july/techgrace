@@ -1,0 +1,9 @@
+<svg width="125" height="141" viewBox="0 0 125 141" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="64" cy="68" r="57" fill="#F4E2FF"/>
+<path d="M48.5 62.8334V57.6667C48.5 49.1159 51.0833 42.1667 64 42.1667C76.9167 42.1667 79.5 49.1159 79.5 57.6667V62.8334" stroke="#69308F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64.0001 84.7917C67.5669 84.7917 70.4584 81.9002 70.4584 78.3333C70.4584 74.7665 67.5669 71.875 64.0001 71.875C60.4332 71.875 57.5417 74.7665 57.5417 78.3333C57.5417 81.9002 60.4332 84.7917 64.0001 84.7917Z" stroke="#69308F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76.9168 93.8333H51.0834C40.7501 93.8333 38.1667 91.2499 38.1667 80.9166V75.7499C38.1667 65.4166 40.7501 62.8333 51.0834 62.8333H76.9168C87.2501 62.8333 89.8334 65.4166 89.8334 75.7499V80.9166C89.8334 91.2499 87.2501 93.8333 76.9168 93.8333Z" stroke="#69308F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="9" cy="9" r="9" fill="#69308F"/>
+<circle cx="121" cy="17" r="4" fill="#9958C7" fill-opacity="0.6"/>
+<circle cx="95" cy="136" r="5" fill="#9829E6"/>
+</svg>

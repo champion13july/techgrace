@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "940135729020",
+    "project_id": "jvscan-ca072",
+    "storage_bucket": "jvscan-ca072.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940135729020:android:685e8732d248f747a646f9",
+        "android_client_info": {
+          "package_name": "com.jvscan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCA10mN2veNGOsHZx3ROdvPwTCdDvsCYSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

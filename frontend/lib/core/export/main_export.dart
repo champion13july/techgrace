@@ -1,0 +1,17 @@
+export 'package:firebase_core/firebase_core.dart';
+export 'package:flutter/material.dart';
+export 'package:flutter/services.dart';
+export 'package:jv_scan_new/core/constants/constants.dart';
+export 'package:jv_scan_new/core/services/app_routes.dart';
+export 'package:jv_scan_new/core/utils/theme.dart';
+export 'package:jv_scan_new/view/pages/auth/provider/auth_provider.dart';
+export 'package:jv_scan_new/view/pages/drawer/provider/drawer_provider.dart';
+export 'package:jv_scan_new/view/pages/drawer/provider/my_report_provider.dart';
+export 'package:jv_scan_new/view/pages/drawer/provider/profile_provider.dart';
+export 'package:jv_scan_new/view/pages/drawer/provider/subscription_provider.dart';
+export 'package:jv_scan_new/view/pages/drawer/provider/ticket_provider.dart';
+export 'package:jv_scan_new/view/pages/home/provider/home_provider.dart';
+export 'package:jv_scan_new/view/pages/record/provider/record_provider.dart';
+export 'package:jv_scan_new/view/pages/sound/provider/audio_provider.dart';
+export 'package:package_info_plus/package_info_plus.dart';
+export 'package:provider/provider.dart';
